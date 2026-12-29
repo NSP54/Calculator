@@ -11,7 +11,7 @@ Array.from(buttons).forEach((each)=>{
 
         }else if(e.target.innerHTML == "AC"){
             string = " ";
-            document.querySelector("input").string;
+            document.querySelector("input").value = string;
 
         }else if(e.target.innerHTML == "Back"){
             string = string.slice(0,-1);
