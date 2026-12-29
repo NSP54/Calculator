@@ -1,0 +1,71 @@
+body h1{
+    text-align: center;
+}
+
+.container{
+    border: 2px solid black;
+    border-radius: 9px;
+    background-color: antiquewhite;
+      display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-direction: column;
+     
+     padding: 10px;
+     
+}
+body{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+.container .row{
+    padding: 3px;
+}
+ 
+.row button{
+    padding: 25px;
+    margin: 0 3px;
+    border-radius: 9px;
+    cursor: pointer;
+    border: 2px solid black;
+    box-shadow: 4px 4px 4px black;
+    transition: all 0.2s ease-in;
+
+ }
+
+.row button:hover{
+    transform: translateY(3px);
+    background-color: rgb(153, 136, 136);
+
+
+ }
+
+
+ .row input{
+    padding: 40px 10px;
+    font-size: 22px;
+    border: 2px solid black;
+    border-radius: 9px;
+    margin: 5px;
+    box-shadow: 3px 2px 2px black;
+    cursor: pointer;
+    transition: all 0.2s ease-in;
+ }
+ 
+ .row input:hover{
+    transform: translateY(2px);
+    background-color: azure;
+ }
+
+
+ @media only screen and (min-width: 720px){
+    .container{
+        max-width: 40vw;
+        margin: auto;
+    }
+ }
+ 
+ .container .row:nth-child(2) button{
+    background-color: rgb(51, 196, 26);
+    color:white;
+ }
